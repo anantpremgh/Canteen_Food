@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>College Mess</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>College Mess</h1>
+  </header>
+
+  <main>
+    <section id="menu" class="section active">
+      <h2 class="section-title menu-title">Menu</h2>
+      <div id="menu-grid" class="menu-grid">
+        <div class="menu-item" data-id="1">
+          <img src="Water.jpg" alt="Water" />
+          <div class="menu-item-name">Water</div>
+          <div class="menu-item-price">₹5</div>
+          <button class="add-btn">Add to Cart</button>
+        </div>
+        <div class="menu-item" data-id="2">
+          <img src="Full veg thali.jpg" alt="Full Veg Thali" />
+          <div class="menu-item-name">Full Veg Thali</div>
+          <div class="menu-item-price">₹90</div>
+          <button class="add-btn">Add to Cart</button>
+        </div>
+        <div class="menu-item" data-id="3">
+          <img src="Dosha.jpg" alt="Dosha" />
+          <div class="menu-item-name">Dosha</div>
+          <div class="menu-item-price">₹70</div>
+          <button class="add-btn">Add to Cart</button>
+        </div>
+        <div class="menu-item" data-id="4">
+          <img src="Rumali roti.jpeg" alt="Rumali Roti" />
+          <div class="menu-item-name">Rumali Roti</div>
+          <div class="menu-item-price">₹8</div>
+          <button class="add-btn">Add to Cart</button>
+        </div>
+        <div class="menu-item" data-id="5">
+          <img src="Tandoori roti.jpg" alt="Tandoori Roti" />
+          <div class="menu-item-name">Tandoori Roti</div>
+          <div class="menu-item-price">₹12</div>
+          <button class="add-btn">Add to Cart</button>
+        </div>
+        <div class="menu-item" data-id="6">
+          <img src="Butter naan.jpg" alt="Butter Naan" />
+          <div class="menu-item-name">Butter Naan</div>
+          <div class="menu-item-price">₹15</div>
+          <button class="add-btn">Add to Cart</button>
+        </div>
+        <div class="menu-item" data-id="7">
+          <img src="Garlic naan.webp" alt="Garlic Naan" />
+          <div class="menu-item-name">Garlic Naan</div>
+          <div class="menu-item-price">₹18</div>
+          <button class="add-btn">Add to Cart</button>
+        </div>
+        <div class="menu-item" data-id="8">
+          <img src="Shahi paneerr.jpg" alt="Shahi Paneer" />
+          <div class="menu-item-name">Shahi Paneer</div>
+          <div class="menu-item-price">₹40</div>
+          <button class="add-btn">Add to Cart</button>
+        </div>
+        <div class="menu-item" data-id="9">
+          <img src="Matar paneer.webp" alt="Matar Paneer" />
+          <div class="menu-item-name">Matar Paneer</div>
+          <div class="menu-item-price">₹35</div>
+          <button class="add-btn">Add to Cart</button>
+        </div>
+        <div class="menu-item" data-id="10">
+          <img src="Veg biryani.jpg" alt="Veg Biryani" />
+          <div class="menu-item-name">Veg Biryani</div>
+          <div class="menu-item-price">₹30</div>
+          <button class="add-btn">Add to Cart</button>
+        </div>
+        <div class="menu-item" data-id="11">
+          <img src="Lassi.jpg" alt="Lassi" />
+          <div class="menu-item-name">Lassi</div>
+          <div class="menu-item-price">₹40</div>
+          <button class="add-btn">Add to Cart</button>
+        </div>
+        <div class="menu-item" data-id="12">
+          <img src="Burger.jpeg" alt="Veg Burger" />
+          <div class="menu-item-name">Veg Burger</div>
+          <div class="menu-item-price">₹59</div>
+          <button class="add-btn">Add to Cart</button>
+        </div>
+        <div class="menu-item" data-id="13">
+          <img src="Pizza.jpeg" alt="Pizza" />
+          <div class="menu-item-name">Pizza</div>
+          <div class="menu-item-price">₹99</div>
+          <button class="add-btn">Add to Cart</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="orders" class="section">
+      <div class="orders-header">
+        <h2 class="section-title orders-title">My Orders</h2>
+        <div id="item-count" class="item-count" style="display: none;"></div>
+      </div>
+      <div id="orders-list" class="orders-list"></div>
+    </section>
+
+    <section id="payment" class="section">
+      <h2 class="section-title payment-title">Payment</h2>
+      <div class="payment-container">
+        <div id="order-summary" class="order-summary"></div>
+        <div id="total-amount" class="total-amount">₹0</div>
+        <form id="payment-form" class="payment-form">
+          <h3>Choose Payment Mode</h3>
+          <label class="payment-option"><input type="radio" name="paymentMode" value="card" required> Card Payment</label>
+          <label class="payment-option"><input type="radio" name="paymentMode" value="upi"> UPI Payment</label>
+          <label class="payment-option"><input type="radio" name="paymentMode" value="cash"> Cash on Delivery</label>
+          <div id="payment-details" class="payment-details"></div>
+          <button type="submit" id="pay-btn" class="pay-btn" disabled>Pay Now</button>
+        </form>
+        <div id="payment-message" class="payment-message" style="display: none;"></div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="footer-nav">
+    <button id="nav-menu" class="nav-btn active"><div class="nav-icon">🏠</div><div class="nav-text">Menu</div></button>
+    <button id="nav-orders" class="nav-btn"><div class="nav-icon">🛒</div><div class="nav-text">Cart</div><span id="cart-badge" class="cart-badge" style="display:none;"></span></button>
+    <button id="nav-payment" class="nav-btn"><div class="nav-icon">💳</div><div class="nav-text">Pay</div></button>
+  </nav>
+  <script src="script.js"></script>
+</body>
+</html>
